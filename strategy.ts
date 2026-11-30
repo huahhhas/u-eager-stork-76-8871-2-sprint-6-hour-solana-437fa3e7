@@ -79,9 +79,9 @@ export interface SprintParams {
 
 export const DEFAULT_PARAMS: SprintParams = {
   windowTrades: 40,
-  minNetSol: 0.4,
+  minNetSol: 0.6,
   minBuys: 4,
-  minBuyers: 4,
+  minBuyers: 5,
   minRise: 0.03,
   maxRise: 1.2,
   nearHigh: 0.93,
@@ -96,7 +96,7 @@ export const DEFAULT_PARAMS: SprintParams = {
   buySlippageBps: 1500,
   stopLoss: 0.8,
   trailArm: 0.2,
-  trailDrop: 0.6,
+  trailDrop: 0.7,
   takeProfit: 5.0,
   fadeWindowTrades: 15,
   fadeNetSol: 0.3,
